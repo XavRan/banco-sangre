@@ -1,0 +1,18 @@
+{
+  "componente": "globulos_rojos",
+  "umbral_stock_disponible_por_grupo": {
+    "O-": 10,
+    "O+": 25,
+    "A+": 20,
+    "A-": 8,
+    "B+": 10,
+    "B-": 4,
+    "AB+": 4,
+    "AB-": 2
+  },
+  "alerta_vencimiento_dias": {
+    "globulos_rojos": 3,
+    "plasma": 3,
+    "plaquetas": 1
+  }
+}

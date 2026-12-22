@@ -1,0 +1,11 @@
+DATOS 100 % FICTICIOS. No corresponden a personas, pacientes, notas ni registros reales.
+Problema 2: Banco de sangre. Fecha de referencia: 16-12-2026.
+
+unidades.csv: inventario. componente: globulos_rojos, plaquetas, plasma. estado: disponible, reservada, transfundida, descartada. Algunas unidades ya vencidas siguen marcadas como disponibles a propósito.
+solicitudes.jsonl: una solicitud por línea. Hay solicitudes repetidas (mismo request_id) a propósito, y algunas imposibles de cumplir.
+donantes.csv: donantes ficticios. diferido: si/no.
+umbrales.json: stock mínimo disponible de glóbulos rojos por grupo y días de alerta de vencimiento.
+establecimientos.csv: el hospital ficticio que solicita sangre (código DEIS inventado, región, comuna y servicio de salud según la Norma Técnica N°231).
+ejemplos_aceptacion.json: los casos de los criterios de aceptación con su resultado esperado.
+CODIGOS_N231.md y codigos_n231/: listas oficiales usadas, copiadas sin cambios. Las solicitudes identifican al paciente con tipo_identificador 7 (número de historia clínica).
+Las reglas de vida útil y de compatibilidad son ejemplos de este desafío, no son norma técnica. La Norma Técnica N°231 no regula la sangre ni sus hemocomponentes.

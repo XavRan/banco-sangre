@@ -1,0 +1,100 @@
+{
+  "fecha_referencia": "2026-12-16",
+  "nota": "Casos de los criterios de aceptación y su resultado esperado. Úsalos como pruebas.",
+  "CA1": {
+    "receptor": "O+",
+    "unidades": [
+      {
+        "unidad_id": "U-101",
+        "grupo": "O+",
+        "componente": "globulos_rojos",
+        "vence": "2026-12-20",
+        "estado": "disponible"
+      },
+      {
+        "unidad_id": "U-102",
+        "grupo": "O+",
+        "componente": "globulos_rojos",
+        "vence": "2026-12-18",
+        "estado": "disponible"
+      }
+    ],
+    "esperado_reserva": "U-102"
+  },
+  "CA2": {
+    "receptor": "A+",
+    "unidades": [
+      {
+        "unidad_id": "U-301",
+        "grupo": "A-",
+        "vence": "2026-12-25"
+      },
+      {
+        "unidad_id": "U-302",
+        "grupo": "O+",
+        "vence": "2026-12-20"
+      },
+      {
+        "unidad_id": "U-303",
+        "grupo": "O-",
+        "vence": "2026-12-22"
+      }
+    ],
+    "esperado_reserva": "U-302",
+    "queda_para_el_final": "U-303"
+  },
+  "CA3": {
+    "receptor": "A-",
+    "unidades": [
+      {
+        "unidad_id": "U-401",
+        "grupo": "O+",
+        "vence": "2026-12-20"
+      },
+      {
+        "unidad_id": "U-402",
+        "grupo": "A+",
+        "vence": "2026-12-21"
+      }
+    ],
+    "esperado": "rechazada: sin unidades compatibles"
+  },
+  "CA4": {
+    "glóbulos_rojos_extraidos": "2026-11-05",
+    "esperado_vence": "2026-12-17",
+    "plaquetas_extraidas": "2026-12-12",
+    "plaquetas_esperado_vence": "2026-12-17",
+    "esperado_alerta_plaquetas_en_fecha_referencia": "vence en 1 día"
+  },
+  "CA5": {
+    "request_id": "REQ-9001",
+    "enviada_veces": 2,
+    "esperado_reservas": 1
+  },
+  "CA6": {
+    "unidad": {
+      "unidad_id": "U-501",
+      "grupo": "O+",
+      "componente": "globulos_rojos",
+      "fecha_extraccion": "2026-11-01",
+      "estado": "disponible"
+    },
+    "esperado": "rechazada y la unidad queda descartada (venció el 2026-12-13)"
+  },
+  "CA7": {
+    "donantes": [
+      {
+        "donante_id": "D-10",
+        "ultima_donacion": "2026-09-10"
+      },
+      {
+        "donante_id": "D-11",
+        "ultima_donacion": "2026-10-01"
+      }
+    ],
+    "esperado_elegibles": [
+      "D-10"
+    ],
+    "nota": "Ambos existen en donantes.csv con grupo O-."
+  }
+}
