@@ -71,7 +71,7 @@ La reserva es **atómica**: si se piden 3 y hay 2 compatibles, se rechaza toda l
 
 ## 2. Cómo validé los casos límite
 
-Con pytest (31 tests, todos en verde):
+Con pytest (32 tests, todos en verde):
 
 | Validación | Test |
 |---|---|
@@ -127,7 +127,7 @@ Horas aproximadas: 5.
 python -m venv .venv && . .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 
-# pruebas (31)
+# pruebas (32)
 pytest
 
 # demo: procesa el paquete completo y escribe salida/informe.json + bitacora.csv
